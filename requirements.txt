@@ -1,49 +1,38 @@
-# Core Image Processing
-pillow>=9.0.0
-opencv-python>=4.5.0
-numpy>=1.24.0
+# Core dependencies
+opencv-python>=4.8.0
+pillow
+pytesseract
+numpy
+tqdm
 
-# OCR and Text Processing
-pytesseract>=0.3.8
-easyocr>=1.6.0
-langdetect>=1.0.9
-spacy>=3.4.0
+# Web Interface
+flask>=2.3.0
 
-# AI/ML Models - Compatible with Python 3.13
-torch>=2.0.0
-torchvision>=0.15.0
-transformers>=4.30.0
-scikit-learn>=1.3.0
+# ML and Processing
+tensorflow>=2.12.0
+imagehash
+requests
 
-# Alternative CLIP implementation
-open-clip-torch>=2.20.0
+# Modern Face Detection (highly recommended)
+mediapipe>=0.10.0
 
-# Face Detection and Recognition (may need manual compilation for Python 3.13)
-# face-recognition>=1.3.0
-# dlib>=19.24.0
+# Optional Advanced Face Recognition (can be tricky to install)
+# face_recognition
+# dlib
 
-# NLP and Search
-fuzzywuzzy>=0.18.0
-python-levenshtein>=0.20.0
+# If face_recognition installation fails:
+# 1. Install Visual Studio Build Tools or Visual Studio Community
+# 2. Install CMake: https://cmake.org/download/
+# 3. pip install dlib
+# 4. pip install face_recognition
 
-# Web Framework and API
-fastapi>=0.100.0
-uvicorn>=0.22.0
-python-multipart>=0.0.6
+# Alternative lightweight options:
+# tensorflow-lite-runtime  # Use this instead of tensorflow for smaller installs
+# onnxruntime             # Alternative to TensorFlow
 
-# Database
-sqlalchemy>=2.0.0
-
-# Reports and Documents
-reportlab>=4.0.0
-matplotlib>=3.6.0
-seaborn>=0.12.0
-
-# Additional utilities
-requests>=2.31.0
-cryptography>=41.0.0
-
-# GUI - tkinter is built into Python, no need to install
-
-# Image processing alternatives if dlib fails
-opencv-contrib-python>=4.5.0
+# Built-in packages (no installation needed):
+# - sqlite3
+# - hashlib
+# - pathlib
+# - datetime
+# - logging
